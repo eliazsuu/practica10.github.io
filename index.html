@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayStation 5 - Información Interactiva</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <h1>PlayStation 5 🎮</h1>
+    <p>Haz clic en la imagen para conocer más sobre esta consola.</p>
+
+    <img src="ps5.webp"
+         alt="Consola PlayStation 5" id="imagenPS5" onclick="mostrarInfo()">
+
+    <div id="panel" class="oculto">
+        <div class="contenido">
+            <h2>Información sobre la PlayStation 5</h2>
+            <p>La <strong>PlayStation 5</strong> es la consola más reciente de Sony, lanzada en noviembre de 2020. 
+            Cuenta con un potente hardware que permite jugar en 4K, un SSD ultrarrápido que reduce los tiempos de carga, 
+            y el control <strong>DualSense</strong> con retroalimentación háptica y gatillos adaptativos.</p>
+
+            <p>Además, ofrece retrocompatibilidad con la mayoría de los juegos de PS4 y soporte para realidad virtual 
+            con el nuevo sistema <em>PlayStation VR2</em>.</p>
+
+            <button onclick="cerrarInfo()">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
